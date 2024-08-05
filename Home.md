@@ -9,5 +9,5 @@
  + [Vũ Hoàng](https://www.facebook.com/profile.php?id=100054102712514)
  + Và Những Cá Nhân Khác
 ### Góp Ý Cho Dự Án Tại:
- + [Gmail](mailto:anhkhoale05052010@gmail.com)
  + [Google Form](https://docs.google.com/forms/d/1NyJjdu-syhL4bYgs4OzYiWL13STUx57MX3JbopQI1k4)
+### _Phiên Bản Wiki Pre-Release 0.1.3_
