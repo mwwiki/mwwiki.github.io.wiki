@@ -10,4 +10,4 @@
  + Và Những Cá Nhân Khác
 ### Góp Ý Cho Dự Án Tại:
  + [Gmail](ankhoale05052010@gmail.com)
- + [Google Form](https://docs.google.com/forms/d/1NyJjdu-syhL4bYgs4OzYiWL13STUx57MX3JbopQI1k4]
+ + [Google Form](https://docs.google.com/forms/d/1NyJjdu-syhL4bYgs4OzYiWL13STUx57MX3JbopQI1k4)
