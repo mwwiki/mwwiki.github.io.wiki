@@ -3,6 +3,7 @@
  + [开发者脚本帮助文档](https://developers.mini1.cn/wiki/)
  + [WIKI - Mini World: CREATA VN](https://wiki.miniworldgame.vn/doku.php?id=developer_center:developer_editor:script)
  + [创作者学院](https://dev-wiki.mini1.cn/cyclopdeia?wikiMenuId=3&wikiId=1352)
+ + [WIKI - Mini World: CREATA](https://wiki.miniworldgame.com/doku.php?id=developer_center:documentation)
 ### Cảm Ơn Tất Cả Những Người Đã Đóng Góp Cho Dự Án:
  + [Squid Sad](https://www.facebook.com/zhangXiaomaru)
  + [Bẻo Bẻo](https://www.facebook.com/profile.php?id=100095082205079)
