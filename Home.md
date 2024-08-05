@@ -11,4 +11,4 @@
  + Và Những Cá Nhân Khác
 ### Góp Ý Cho Dự Án Tại:
  + [Google Form](https://docs.google.com/forms/d/1NyJjdu-syhL4bYgs4OzYiWL13STUx57MX3JbopQI1k4)
-### _Phiên Bản Wiki Pre-Release 0.1.3_
+_Phiên Bản Wiki Pre-Release 0.1.3_
